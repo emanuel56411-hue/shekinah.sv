@@ -1,6 +1,7 @@
 import { Cormorant_Garamond, Source_Sans_3 } from "next/font/google";
 import type { Metadata } from "next";
 import Script from "next/script";
+import { Analytics } from "@vercel/analytics/next";
 import { AppProviders } from "@/components/providers/app-providers";
 import { SiteBackground } from "@/components/layout/site-background";
 import { SiteHeader } from "@/components/layout/site-header";
@@ -100,6 +101,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           {children}
           <SiteFooter />
         </AppProviders>
+        <Analytics />
       </body>
     </html>
   );
